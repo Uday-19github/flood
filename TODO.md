@@ -1,0 +1,3 @@
+- [x] Remove location div from Flood.tsx
+- [ ] Remove location div from Cyclone.tsx
+- [ ] Remove location div from Earthquake.tsx

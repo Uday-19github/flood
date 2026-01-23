@@ -1,0 +1,27 @@
+Date,Time,Type,Wind,Pressure,Latitude(°N),Longitude(°E),Humidity(%),Temperature(°C),Visibility(km),Precipitation(mm),SST(°C),Storm Surge(m),Wave Height(m),Air Density( kg/m³)
+May 19,06:00,Low Pressure Area,55,976,20.0°N,85.0°E,80%,28°C,10 km,5 mm,28°C,1.5 m,2.0 m,1.225 kg/m³
+May 19,06:00,Low Pressure Area,55,976,20.0,85.0,80,28,10 ,5 ,28,1.5,2.0,1.225 
+May 18,18:00,Low Pressure Area,95,959,19.5,84.5,82,27,9 ,10 ,27,1.4,1.8,1.225 
+May 18,06:00,Low Pressure Area,150,951,19.0,84.0,85,26,8 ,15 ,26,1.3,1.7,1.225 
+May 17,18:00,Extremely Severe Cyclonic Storm,205,942,18.5,83.5,88,25,7 ,20 ,25,1.2,1.6,1.225 
+May 17,12:00,Extremely Severe Cyclonic Storm,205,949,18.0,83.0,89,24,6 ,25 ,24,1.1,1.5,1.225 
+May 17,06:00,Extremely Severe Cyclonic Storm,215,939,17.5,82.5,90,23,5 ,30 ,23,1.0,1.4,1.225 
+May 17,00:00,Extremely Severe Cyclonic Storm,220,935,17.0,82.0,92,22,4 ,35 ,22,0.9,1.3,1.225 
+May 16,18:00,Extremely Severe Cyclonic Storm,205,941,16.5,81.5,94,21,3 ,40 ,21,0.8,1.2,1.225 
+May 16,12:00,Extremely Severe Cyclonic Storm,185,952,16.0,81.0,95,20,2 ,45 ,20,0.7,1.1,1.225 
+May 16,06:00,Very Severe Cyclonic Storm,165,962,15.5,80.5,96,19,1 ,50 ,19,0.6,1.0,1.225 
+May 16,00:00,Very Severe Cyclonic Storm,140,972,15.0,80.0,97,18,0.9 ,55 ,18,0.5,0.9,1.225 
+May 15,18:00,Severe Cyclonic Storm,120,976,14.5,79.5,98,17,0.8 ,60 ,17,0.4,0.8,1.225 
+May 15,12:00,Severe Cyclonic Storm,110,979,14.0,79.0,99,16,0.7 ,65 ,16,0.3,0.7,1.225 
+May 15,06:00,Severe Cyclonic Storm,100,986,13.5,78.5,100,15,0.6 ,70 ,15,0.2,0.6,1.225 
+May 15,00:00,Cyclonic Storm,95,989,13.0,78.0,100,14,0.5 ,75 ,14,0.1,0.5,1.225 
+May 14,18:00,Cyclonic Storm,85,989,12.5,77.5,100,13,0.4 ,80 ,13,0.1,0.4,1.225 
+May 14,12:00,Cyclonic Storm,75,996,12.0,77.0,100,12,0.3 ,85 ,12,0.1,0.3,1.225 
+May 14,06:00,Cyclonic Storm,75,998,11.5,76.5,100,11,0.2 ,90 ,11,0.1,0.2,1.225 
+May 14,00:00,Depression,55,997,11.0,76.0,100,10,0.1 ,95 ,10,0.1,0.1,1.225 
+May 13,18:00,Depression,55,1000,10.5,75.5,100,9,0.1 ,100 ,9,0.1,0.1,1.225 
+May 13,12:00,Depression,55,1000,10.0,75.0,100,8,0.1 ,105 ,8,0.1,0.1,1.225 
+May 13,06:00,Depression,45,1002,9.5,74.5,100,7,0.1 ,110 ,7,0.1,0.1,1.225 
+May 13,00:00,Disturbance,35,1004,9.0,74.0,100,6,0.1 ,115 ,6,0.1,0.1,1.225 
+May 12,18:00,Disturbance,35,1005,8.5,73.5,100,5,0.1 ,120 ,5,0.1,0.1,1.225 
+May 12,12:00,Depression,45,1004,8.0,73.0,100,4,0.1 ,125 ,4,0.1,0.1,1.225 
