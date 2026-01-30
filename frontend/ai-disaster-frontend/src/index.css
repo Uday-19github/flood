@@ -34,6 +34,21 @@ body.earthquake {
   background-attachment: fixed;
 }
 
+body.heatwave {
+  background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+body.wildfire {
+  background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-color: #020617;
+}
+
 /* ===== LAYOUT ===== */
 .app {
   max-width: 1200px;

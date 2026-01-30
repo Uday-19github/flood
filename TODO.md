@@ -1,3 +1,7 @@
 - [x] Remove location div from Flood.tsx
-- [ ] Remove location div from Cyclone.tsx
-- [ ] Remove location div from Earthquake.tsx
+- [x] Remove location div from Cyclone.tsx
+- [x] Remove location div from Earthquake.tsx
+- [x] Add Heatwave prediction page
+- [x] Add Wildfire prediction page
+- [x] Add Heatwave backend prediction endpoint
+- [x] Add Wildfire backend prediction endpoint

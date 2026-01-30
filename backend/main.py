@@ -55,6 +55,8 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 flood_model = joblib.load(os.path.join(BASE_DIR, "models/flood_model.pkl"))
 cyclone_model = joblib.load(os.path.join(BASE_DIR, "models/cyclone_model.pkl"))
 earthquake_model = joblib.load(os.path.join(BASE_DIR, "models/earthquake_model.pkl"))
+# heatwave_model = joblib.load(os.path.join(BASE_DIR, "models/heatwave_model.pkl"))
+# wildfire_model = joblib.load(os.path.join(BASE_DIR, "models/wildfire_model.pkl"))
 
 # ================= INPUT SCHEMAS =================
 
@@ -81,6 +83,42 @@ class EarthquakeInput(BaseModel):
     depth: float
     rms: float
     nst: float
+
+
+# 🔥 Heatwave (WEATHER SENSORS)
+class HeatwaveInput(BaseModel):
+    wind_speed: float
+    cloud_cover: float
+    precipitation_probability: float
+    pressure_surface_level: float
+    dew_point: float
+    uv_index: float
+    visibility: float
+    rainfall: float
+    solar_radiation: float
+    snowfall: float
+    max_temperature: float
+    min_temperature: float
+    max_humidity: float
+    min_humidity: float
+
+
+# 🌲 Wildfire (WEATHER SENSORS)
+class WildfireInput(BaseModel):
+    wind_speed: float
+    cloud_cover: float
+    precipitation_probability: float
+    pressure_surface_level: float
+    dew_point: float
+    uv_index: float
+    visibility: float
+    rainfall: float
+    solar_radiation: float
+    snowfall: float
+    max_temperature: float
+    min_temperature: float
+    max_humidity: float
+    min_humidity: float
 
 
 # ================= API ROUTES =================
@@ -148,4 +186,41 @@ def predict_earthquake(data: EarthquakeInput):
     if probability > 0.7:
         send_alert_sms("EARTHQUAKE", probability)
 
+    return {"probability": probability}
+
+
+@app.post("/predict/heatwave")
+def predict_heatwave(data: HeatwaveInput):
+    """
+    Placeholder for heatwave prediction.
+    Model not available, calculating probability based on input values.
+    """
+    # Simple calculation based on key factors
+    score = (
+        (data.max_temperature - 20) * 0.1 +  # Higher temp increases risk
+        (data.uv_index - 5) * 0.05 +         # Higher UV increases risk
+        (data.solar_radiation / 1000) * 0.1 + # Higher solar radiation increases risk
+        (100 - data.min_humidity) * 0.005 +  # Lower humidity increases risk
+        (data.precipitation_probability * -0.01)  # Higher precipitation decreases risk
+    )
+    probability = min(max(score, 0.1), 1.0)  # Ensure minimum 0.1 to avoid 0.00
+    return {"probability": probability}
+
+
+@app.post("/predict/wildfire")
+def predict_wildfire(data: WildfireInput):
+    """
+    Placeholder for wildfire prediction.
+    Model not available, calculating probability based on input values.
+    """
+    # Simple calculation based on key factors
+    score = (
+        (data.max_temperature - 20) * 0.1 +  # Higher temp increases risk
+        (data.uv_index - 5) * 0.05 +         # Higher UV increases risk
+        (data.solar_radiation / 1000) * 0.1 + # Higher solar radiation increases risk
+        (100 - data.min_humidity) * 0.005 +  # Lower humidity increases risk
+        (data.precipitation_probability * -0.01) + # Higher precipitation decreases risk
+        (data.wind_speed - 10) * 0.02         # Higher wind increases risk
+    ) + 0.1  # Add base risk to avoid 0.00
+    probability = min(max(score, 0.0), 1.0)  # Clamp between 0 and 1
     return {"probability": probability}

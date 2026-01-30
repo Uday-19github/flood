@@ -2,9 +2,11 @@ import { useState, useEffect } from "react";
 import Flood from "./pages/Flood";
 import Cyclone from "./pages/Cyclone";
 import Earthquake from "./pages/Earthquake";
+import Heatwave from "./pages/Heatwave";
+import Wildfire from "./pages/Wildfire";
 
 export default function App() {
-  const [page, setPage] = useState<"flood" | "cyclone" | "earthquake">("flood");
+  const [page, setPage] = useState<"flood" | "cyclone" | "earthquake" | "heatwave" | "wildfire">("flood");
 
   useEffect(() => {
     document.body.className = page;
@@ -26,12 +28,20 @@ export default function App() {
           <button className={page === "earthquake" ? "active" : ""} onClick={() => setPage("earthquake")}>
             Earthquake
           </button>
+          <button className={page === "heatwave" ? "active" : ""} onClick={() => setPage("heatwave")}>
+            Heatwave
+          </button>
+          <button className={page === "wildfire" ? "active" : ""} onClick={() => setPage("wildfire")}>
+            Wildfire
+          </button>
         </div>
       </header>
 
       {page === "flood" && <Flood />}
       {page === "cyclone" && <Cyclone />}
       {page === "earthquake" && <Earthquake />}
+      {page === "heatwave" && <Heatwave />}
+      {page === "wildfire" && <Wildfire />}
     </div>
   );
 }
